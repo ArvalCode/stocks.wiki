@@ -19,6 +19,7 @@ StockHolding
 	{
 	::new(stock, quanitity, purchase_price) Object for storing into a vector in User object
 	}
+
 User
     {
     ::new (creates objects)
