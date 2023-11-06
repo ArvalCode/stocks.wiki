@@ -2,19 +2,17 @@
 
 ## User
 
-### hi
-    {
+
     ::new (creates objects)
     ::change_username
     ::change_username
-    ::change_username
-    ::change_email
-    ::change_password
-    ::return_username
-    ::return_password
-    ::add_stockholding(stock, quantity, purchase_price) (Adds the stock holdings to the user portfolio)
-    ::get_stock_holdings (Returns the vector that contains the portfolio)
-    }
+    ### ::change_username
+    ### ::change_email
+    ### ::change_password
+    ### ::return_username
+    ### ::return_password
+    ### ::add_stockholding(stock, quantity, purchase_price) (Adds the stock holdings to the user portfolio)
+    ### ::get_stock_holdings (Returns the vector that contains the portfolio)
 
 
 ## Stock
