@@ -1,4 +1,6 @@
-# User
+# Mod/Objects
+
+## User
     {
     ::new (creates objects)
     ::change_username
@@ -13,18 +15,18 @@
     }
 
 
-# Stock
+## Stock
     {
     ::new(name, symbol, market_cap, share_price) (creates the object)
     }
 
 
-# StockHolding
+## StockHolding
     {
     ::new(stock, quanitity, purchase_price) Object for storing into a vector in User object
     }
 
-# User
+## User
     {
     ::new (creates objects)
     ::change_username (Updates the username)
@@ -38,17 +40,17 @@
     ::combine_stock_holdings (Combines stock holdings data)
     }
 
-# Stock
+## Stock
     {
     ::new(name, symbol, market_cap, share_price) (creates the object)
     }
 
-# StockHolding
+## StockHolding
     {
     ::new(stock, quantity, purchase_price) (Object for storing into a vector in User object)
     }
 
-# CombinedStockHoldingData
+## CombinedStockHoldingData
     {
     ::total_quantity (Returns the total quantity of stock holdings)
     ::total_value (Returns the total value of stock holdings)
