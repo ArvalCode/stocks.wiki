@@ -1,9 +1,11 @@
 # Mod/Objects
 
 ## User
+
+### hi
     {
-    ### ::new (creates objects)
-    ### ::change_username
+    ::new (creates objects)
+    ::change_username
     ::change_username
     ::change_username
     ::change_email
