@@ -1,5 +1,5 @@
 User
-	{
+{
 ::new (creates objects)
 ::change_username
 ::change_email
@@ -11,13 +11,14 @@ User
 }
 
 Stock
-	{
+{
 ::new(name, symbol, market_cap, share_price) (creates the object)
 }
 
 StockHolding
-	{
+{
 ::new(stock, quanitity, purchase_price) Object for storing into a vector in User object
+}
 User
     {
     ::new (creates objects)
