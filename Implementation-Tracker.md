@@ -3,7 +3,7 @@
 ## User
     {
     ### ::new (creates objects)
-    ::change_username
+    ### ::change_username
     ::change_username
     ::change_username
     ::change_email
