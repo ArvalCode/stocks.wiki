@@ -1,4 +1,4 @@
-``User
+User
     {
     ::new (creates objects)
     ::change_username
