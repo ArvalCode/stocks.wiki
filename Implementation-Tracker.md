@@ -3,9 +3,9 @@
 ## User
 
 
-    ::new (creates objects)
-    ::change_username
-    ::change_username
+    ### ::new (creates objects)
+    ### ::change_username
+    ### ::change_username
     ### ::change_username
     ### ::change_email
     ### ::change_password
